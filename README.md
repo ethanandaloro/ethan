@@ -33,23 +33,17 @@ My research broadly explores media psychology and people’s perceptions of news
 
 ---
 
-## Manuscripts Under Review
-
-**Andaloro, E.**, Silva, D. E., & Appelman, A. (2026). _Thinking slow about the news: Name recognition, uncertainty, and partisan bias in media credibility judgments_ \[Manuscript submitted for publication].
-
----
-
 ## Conference Presentations
-**Andaloro, E.**, Silva, D. E., & Appelman, A. (2026, November 20–22). _Thinking slow about the news: Name recognition, uncertainty, and partisan bias in media credibility judgments_ [Conference poster; earlier version presented at AEJMC Midwinter 2026]. Society of Judgment and Decision Making, San Diego, CA, United States.  
+**Andaloro, E.**, Silva, D. E., & Appelman, A. (2026, November 20–22). _Thinking slow about the news: Name recognition, uncertainty, and partisan bias in media credibility judgments_ [Conference poster; earlier version presented at AEJMC Midwinter 2026]. Society for Judgment and Decision Making, San Diego, CA, United States.
 
 Muddiman, A., Boczkowski, L., Appelman, A., **Andaloro, E.**, Bell, D. A., & Koliba, C. (2026, September 3–6). _Constructing democratic divides: Villain-victim-hero narratives in news coverage_. Paper presented at the annual meeting of the American Political Science Association, Boston, MA.
 
-**Andaloro, E.** (2026, August 5–8). _The seven senses field lab: Using “show, don’t tell”_ [Conference poster]. AEJMC Annual Conference, New Orleans, LA, United States.  
+**Andaloro, E.** (2026, August 5–8). _The seven senses field lab: Using “show, don’t tell”_ [Conference poster]. AEJMC Annual Conference, New Orleans, LA, United States.
 * **Top Lesson Plan Runner-Up — CSGE Graduate Teaching Showcase**
 
 Finneman, T., & **Andaloro, E.** (2026, June 4–5). _Revenue project: Reviving rural news_ [Conference presentation]. Kansas Press Association, Hutchinson, KS, United States.
 
-**Andaloro, E.** (2026, March 6–7). _Thinking slow about the news: Name recognition, uncertainty, and partisan bias in media credibility judgments_ [Conference presentation]. AEJMC Midwinter, Norman, OK, United States.  
+**Andaloro, E.** (2026, March 6–7). _Thinking slow about the news: Name recognition, uncertainty, and partisan bias in media credibility judgments_ [Conference presentation]. AEJMC Midwinter, Norman, OK, United States.
 * **Top Paper Abstract Award — Mass Communication & Society Division**
 
 ---
@@ -99,9 +93,9 @@ _3 credit hours, 100 undergraduate students_
 _Institute for Policy & Social Research, University of Kansas_ — Fall 2026 – Spring 2027
 
 **Scholars on Site: Reviving Rural News** — 2026  
-_University of Kansas (Hall Center / Scholars on Site; with Kansas Press Association)_ — $15,000  
-- Second Author / Co-Investigator (with Lead PI: Dr. Teri Finneman).
-- Supports expanding reader-focused revenue models (memberships, e-newsletters, and events) across rural Kansas newspapers to address news deserts and declining advertising revenue.
+_Hall Center for the Humanities_ — $15,000  
+- Co-Investigator (with Lead PI: Dr. Teri Finneman).
+- Supports expanding reader-focused revenue models across rural Kansas newspapers to address news deserts and declining advertising revenue.
 
 ---
 
@@ -121,6 +115,7 @@ _AEJMC Midwinter_ — March 2026
 ---
 
 ## Service and Engagement
+
 **Research Assistant**  
 _Scholars on Site: Reviving Rural News, University of Kansas_ — Fall 2026 – Present
 - Conduct community focus groups across rural Kansas to examine local news habits and business model options for rural newspapers.
@@ -162,5 +157,5 @@ _Independent Contractor_ — 2013 – 2022
 
 ## Technical Skills
 
-* **Data Analysis:** R, SPSS, Python, JavaScript
+* **Data Analysis:** R, Python, JavaScript, SPSS
 * **Media Production:** Adobe Creative Cloud, Avid Media Composer, Pro Tools, DaVinci Resolve, Final Cut X
