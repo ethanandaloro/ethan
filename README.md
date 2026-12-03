@@ -1,4 +1,4 @@
-November 2026
+December 2026
 
 # Ethan Andaloro
 
@@ -14,7 +14,7 @@ _University of Kansas_ — Expected Spring 2028
 
 **M.A. in Media and Journalism**  
 _Kent State University_ — Summer 2025  
-* Thesis: [_Modeling Media Credibility Judgments_](http://rave.ohiolink.edu/etdc/view?acc_num=kent175268259224802)
+* Thesis: [_Modeling Media Credibility Judgments_](https://rave.ohiolink.edu/etdc/view?acc_num=kent175268259224802)
 * Advisor: Dr. David E. Silva  
 
 **B.S. in Digital Media Production**  
@@ -34,16 +34,17 @@ My research broadly explores media psychology and people’s perceptions of news
 ---
 
 ## Conference Presentations
-**Andaloro, E.**, Silva, D. E., & Appelman, A. (2026, November 20–22). _Thinking slow about the news: Name recognition, uncertainty, and partisan bias in media credibility judgments_ [Conference poster; earlier version presented at AEJMC Midwinter 2026]. Society for Judgment and Decision Making, San Diego, CA, United States.
 
-Muddiman, A., Boczkowski, L., Appelman, A., **Andaloro, E.**, Bell, D. A., & Koliba, C. (2026, September 3–6). _Constructing democratic divides: Villain-victim-hero narratives in news coverage_. Paper presented at the annual meeting of the American Political Science Association, Boston, MA.
+**Andaloro, E.**, Silva, D. E., & Appelman, A. (2026, November 20–22). _Thinking slow about the news: Name recognition, uncertainty, and partisan bias in media credibility judgments_ (expanded version of AEJMC Midwinter 2026 paper). Society for Judgment and Decision Making, San Diego, CA, United States.
 
-**Andaloro, E.** (2026, August 5–8). _The seven senses field lab: Using “show, don’t tell”_ [Conference poster]. AEJMC Annual Conference, New Orleans, LA, United States.
+Muddiman, A., Boczkowski, L., Appelman, A., **Andaloro, E.**, Bell, D. A., & Koliba, C. (2026, September 3–6). _Constructing democratic divides: Villain-victim-hero narratives in news coverage_. American Political Science Association Annual Meeting, Boston, MA, United States.
+
+**Andaloro, E.** (2026, August 5–8). _The seven senses field lab: Using "show, don’t tell."_ AEJMC Annual Conference, New Orleans, LA, United States.
 * **Top Lesson Plan Runner-Up — CSGE Graduate Teaching Showcase**
 
-Finneman, T., & **Andaloro, E.** (2026, June 4–5). _Revenue project: Reviving rural news_ [Conference presentation]. Kansas Press Association, Hutchinson, KS, United States.
+Finneman, T., & **Andaloro, E.** (2026, June 4–5). _Revenue project: Reviving rural news_. Kansas Press Association, Hutchinson, KS, United States.
 
-**Andaloro, E.** (2026, March 6–7). _Thinking slow about the news: Name recognition, uncertainty, and partisan bias in media credibility judgments_ [Conference presentation]. AEJMC Midwinter, Norman, OK, United States.
+**Andaloro, E.** (2026, March 6–7). _Thinking slow about the news: Name recognition, uncertainty, and partisan bias in media credibility judgments_. AEJMC Midwinter, Norman, OK, United States.
 * **Top Paper Abstract Award — Mass Communication & Society Division**
 
 ---
@@ -89,11 +90,20 @@ _3 credit hours, 100 undergraduate students_
 ---
 
 ## Grants and Fellowships
+
 **Doctoral Research Fellowship**  
 _Institute for Policy & Social Research, University of Kansas_ — Fall 2026 – Spring 2027
 
-**Scholars on Site: Reviving Rural News** — 2026  
-_Hall Center for the Humanities_ — $15,000  
+**Graduate Student Travel Fund** — $500  
+_Graduate & Postdoctoral Affairs, University of Kansas_ — October 2026  
+- Supported travel to present research at the Society for Judgment and Decision Making Annual Meeting in San Diego, CA (November 20–22, 2026).
+
+**Doctoral Program Research Grant** — $650  
+_University of Kansas_ — Spring 2027  
+- Supported research on _Identity-protective cognition and media credibility: A two-response investigation of metacognitive uncertainty_.
+
+**Scholars on Site: Reviving Rural News** — $15,000  
+_Hall Center for the Humanities_ — 2026  
 - Co-Investigator (with Lead PI: Dr. Teri Finneman).
 - Supports expanding reader-focused revenue models across rural Kansas newspapers to address news deserts and declining advertising revenue.
 
@@ -119,8 +129,11 @@ _AEJMC Midwinter_ — March 2026
 **Research Assistant**  
 _Scholars on Site: Reviving Rural News, University of Kansas_ — Fall 2026 – Present
 - Conduct community focus groups across rural Kansas to examine local news habits and business model options for rural newspapers.
-- Moderate public discussions in participating communities between Dr. Teri Finneman and local newspaper publishers on the civic role of journalism.
 - Document and synthesize insights from community members and newsroom staff to support local business and audience strategies.
+- Moderate public discussions with Dr. Teri Finneman, local newspaper publishers, and community members on the civic role of journalism.
+  - Eureka, KS (_Eureka Herald_) — October 20, 2026
+  - Linn County, KS (_Linn County News_) — September 21, 2026
+  - Marysville, KS (_Marysville Advocate_) — August 13, 2026
 
 **Graduate Student Representative**  
 _Kent State University Student Media Board_ — Fall 2024 – Spring 2025
@@ -157,5 +170,5 @@ _Independent Contractor_ — 2013 – 2022
 
 ## Technical Skills
 
-* **Data Analysis:** R, Python, JavaScript, SPSS
+* **Data Analysis:** R, SPSS, Python, JavaScript
 * **Media Production:** Adobe Creative Cloud, Avid Media Composer, Pro Tools, DaVinci Resolve, Final Cut X
