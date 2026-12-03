@@ -99,11 +99,11 @@ _Graduate & Postdoctoral Affairs, University of Kansas_ — October 2026
 - Supported travel to present research at the Society for Judgment and Decision Making Annual Meeting in San Diego, CA (November 20–22, 2026).
 
 **Doctoral Program Research Grant** — $650  
-_University of Kansas_ — Spring 2027  
+_University of Kansas_ — Spring 2026  
 - Supported research on _Identity-protective cognition and media credibility: A two-response investigation of metacognitive uncertainty_.
 
 **Scholars on Site: Reviving Rural News** — $15,000  
-_Hall Center for the Humanities_ — 2026  
+_Hall Center for the Humanities_ — Spring 2026  
 - Co-Investigator (with Lead PI: Dr. Teri Finneman).
 - Supports expanding reader-focused revenue models across rural Kansas newspapers to address news deserts and declining advertising revenue.
 
