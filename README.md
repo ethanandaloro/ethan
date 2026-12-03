@@ -132,7 +132,7 @@ _Scholars on Site: Reviving Rural News, University of Kansas_ — Fall 2026 – 
 - Document and synthesize insights from community members and newsroom staff to support local business and audience strategies.
 - Moderate public discussions with Dr. Teri Finneman, local newspaper publishers, and community members on the civic role of journalism.
   - Eureka, KS (_Eureka Herald_) — October 20, 2026
-  - Linn County, KS (_Linn County News_) — September 21, 2026
+  - Pleasanton, KS (_Linn County News_) — September 21, 2026
   - Marysville, KS (_Marysville Advocate_) — August 13, 2026
 
 **Graduate Student Representative**  
