@@ -29,7 +29,7 @@ _Kent State University_ — Summer 2021
 
 ## Research Interests
 
-My research broadly explores media psychology and people’s perceptions of news media. More specifically, I investigate judgment and decision-making, examining the cognitive mechanisms people use to evaluate media credibility, as well as how metacognition and partisan identity shape evaluations in polarized information environments.
+My research broadly explores media psychology and people’s perceptions of news media. More specifically, I investigate judgment and decision-making, examining the cognitive mechanisms people use to evaluate media credibility, as well as how metacognitive uncertainty and partisan identity shape these evaluations.
 
 ---
 
